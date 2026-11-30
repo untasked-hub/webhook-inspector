@@ -9,6 +9,7 @@ use Illuminate\Support\Facades\URL;
 use Illuminate\Support\Facades\Vite;
 
 $app = Application::configure(basePath: dirname(__DIR__))
+    ->withProviders([\App\Providers\BlogServiceProvider::class])
     ->withRouting(
         web: __DIR__.'/../routes/web.php',
         commands: __DIR__.'/../routes/console.php',

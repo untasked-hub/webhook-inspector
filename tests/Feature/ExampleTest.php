@@ -1,7 +1,11 @@
 <?php
 
-test('home renders Welcome', function () {
-    $this->get('/')->assertOk()->assertSee('Webhook Inspector');
+test('public home allows framing only by itself and Untasked', function () {
+    $this->get('/')
+        ->assertOk()
+        ->assertSee('Webhook Inspector')
+        ->assertHeader('Content-Security-Policy', "frame-ancestors 'self' https://untasked.app")
+        ->assertHeaderMissing('X-Frame-Options');
 });
 
 use App\Jobs\DeliverWebhook;
@@ -26,7 +30,7 @@ test('auth, tenant isolation, encrypted capture, redaction, limits, and history 
         'name' => 'Alice', 'email' => 'alice@example.com',
         'password' => 'correct-horse-battery', 'password_confirmation' => 'correct-horse-battery',
     ])->assertRedirect('/dashboard');
-    $this->get('/dashboard')->assertOk();
+    $this->get('/dashboard')->assertOk()->assertHeader('X-Frame-Options', 'DENY');
 
     $p = $this->postJson('/api/projects', ['name' => 'Billing'])->assertCreated()->json('id');
     $e = $this->postJson('/api/endpoints', ['project_id' => $p, 'name' => 'Stripe', 'retention_days' => 3])->assertCreated()->json('id');

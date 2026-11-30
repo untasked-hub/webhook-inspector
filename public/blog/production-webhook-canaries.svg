@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 354" role="img" aria-labelledby="title desc">
+  <title id="title">Canary completion</title>
+  <desc id="desc">Synthetic event → Ingress and queue → Worker writes marker. 202 acknowledgment. Check by deadline. A passing run observes exactly one marker.</desc>
+  <rect width="480" height="354" rx="18" fill="#0f172a"/>
+  <path d="M27 28v43" stroke="#7dd3fc" stroke-width="4" stroke-linecap="round"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="42" y="45" fill="#f8fafc" font-size="25" font-weight="700" text-anchor="start">Canary completion</text>
+    <text x="42" y="69" fill="#cbd5e1" font-size="17" font-weight="400" text-anchor="start">Track one correlation ID</text>
+    <rect x="28" y="89" width="235" height="44" rx="8" fill="#1e293b" stroke="#7dd3fc"/>
+    <text x="45" y="117" fill="#f8fafc" font-size="18" font-weight="650" text-anchor="start">Synthetic event</text>
+    <rect x="28" y="165" width="235" height="44" rx="8" fill="#1e293b" stroke="#7dd3fc"/>
+    <text x="45" y="193" fill="#f8fafc" font-size="18" font-weight="650" text-anchor="start">Ingress and queue</text>
+    <rect x="28" y="241" width="235" height="44" rx="8" fill="#1e293b" stroke="#7dd3fc"/>
+    <text x="45" y="269" fill="#f8fafc" font-size="18" font-weight="650" text-anchor="start">Worker writes marker</text>
+    <path d="M48 133v29m-5-5 5 5 5-5M48 209v29m-5-5 5 5 5-5M263 187h20m-5-5 5 5-5 5M263 263h20m-5-5 5 5-5 5" fill="none" stroke="#7dd3fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="65" y="155" fill="#cbd5e1" font-size="15" font-weight="400" text-anchor="start">Submit event</text>
+    <text x="65" y="231" fill="#cbd5e1" font-size="15" font-weight="400" text-anchor="start">Process queued job</text>
+    <rect x="290" y="165" width="162" height="44" rx="8" fill="#24334b"/>
+    <rect x="290" y="241" width="162" height="44" rx="8" fill="#24334b"/>
+    <text x="371" y="192" fill="#7dd3fc" font-size="14" font-weight="650" text-anchor="middle">202 acknowledgment</text>
+    <text x="371" y="268" fill="#7dd3fc" font-size="14" font-weight="650" text-anchor="middle">Check by deadline</text>
+    <path d="M28 307h424" stroke="#475569"/>
+    <text x="240" y="333" fill="#e2e8f0" font-size="16" font-weight="500" text-anchor="middle">A passing run observes exactly one marker.</text>
+  </g>
+</svg>

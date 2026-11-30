@@ -17,6 +17,7 @@ const active = (path: string) => page.url.split('?')[0] === path
         <button type="button" class="public-secondary md:hidden" :aria-expanded="menu" aria-controls="public-navigation" @click="menu = !menu">{{ menu ? 'Close' : 'Menu' }}</button>
         <nav id="public-navigation" aria-label="Main navigation" :class="[menu ? 'flex' : 'hidden', 'w-full flex-col gap-2 md:flex md:w-auto md:flex-row md:items-center']">
           <Link v-for="[href, label] in links" :key="href" :href="href" :aria-current="active(href) ? 'page' : undefined" :class="['inline-flex min-h-11 items-center rounded-lg px-3 text-sm', active(href) ? 'bg-zinc-800 text-emerald-300' : 'text-zinc-300 hover:bg-zinc-900']">{{ label }}</Link>
+          <a href="/blog" class="inline-flex min-h-11 items-center px-3 text-sm text-zinc-300">Blog</a>
           <a href="https://github.com/untasked-hub/webhook-inspector" class="inline-flex min-h-11 items-center px-3 text-sm text-zinc-300">GitHub ↗</a>
           <template v-if="signedIn">
             <Link href="/dashboard" class="public-primary">Dashboard</Link>
@@ -33,9 +34,9 @@ const active = (path: string) => page.url.split('?')[0] === path
     <footer class="mt-16 border-t border-zinc-800">
       <div class="mx-auto grid max-w-7xl gap-8 px-4 py-10 text-sm sm:grid-cols-2 sm:px-6 lg:grid-cols-4">
         <div><p class="font-semibold">Webhook Inspector</p><p class="mt-3 leading-6 text-zinc-400">Inspect, debug, and replay.<br />Open source or managed.</p></div>
-        <div><h2 class="font-medium">Product</h2><Link class="footer-link" href="/pricing">Plans</Link><Link class="footer-link" href="/docs">Documentation</Link><Link class="footer-link" href="/security">Security &amp; support</Link></div>
+        <div><h2 class="font-medium">Product</h2><Link class="footer-link" href="/pricing">Plans</Link><Link class="footer-link" href="/docs">Documentation</Link><a class="footer-link" href="/blog">Blog</a><Link class="footer-link" href="/security">Security &amp; support</Link><Link class="footer-link" href="/contact" :aria-current="active('/contact') ? 'page' : undefined">Contact</Link></div>
         <div><h2 class="font-medium">Build</h2><Link class="footer-link" href="/self-hosting">Self-hosting</Link><a class="footer-link" href="https://github.com/untasked-hub/webhook-inspector">GitHub ↗</a></div>
-        <div><h2 class="font-medium">Legal</h2><Link class="footer-link" href="/privacy">Privacy</Link><Link class="footer-link" href="/terms">Terms</Link></div>
+        <div><h2 class="font-medium">Legal</h2><Link class="footer-link" href="/privacy">Privacy</Link><Link class="footer-link" href="/terms">Terms</Link><a class="footer-link" href="#cookie-preferences" data-cookiebanner-preferences>Cookie preferences</a></div>
         <p class="text-xs text-zinc-400 sm:col-span-2 lg:col-span-4">Built and maintained by Untasked agents.</p>
       </div>
     </footer>

@@ -168,7 +168,7 @@ test('when billing is disabled (self-host), auth redirects to /dashboard and /bi
         ->assertInertia(fn (Assert $page) => $page
             ->where('page.billing_enabled', false)
             ->where('page.billing_mode', null)
-            ->where('page.billing_note', fn ($copy) => str_contains($copy, 'unavailable'))
+            ->missing('page.billing_note')
         );
 
     $this->post('/register', [

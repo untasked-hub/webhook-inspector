@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 354" role="img" aria-labelledby="title desc">
+  <title id="title">Retry after commit</title>
+  <desc id="desc">First delivery → Commit receipt → Retry same event. Receipt exists. 204 on repeat. The marker count stays at one.</desc>
+  <rect width="480" height="354" rx="18" fill="#0f172a"/>
+  <path d="M27 28v43" stroke="#fcd34d" stroke-width="4" stroke-linecap="round"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="42" y="45" fill="#f8fafc" font-size="25" font-weight="700" text-anchor="start">Retry after commit</text>
+    <text x="42" y="69" fill="#cbd5e1" font-size="17" font-weight="400" text-anchor="start">Same event, one effect</text>
+    <rect x="28" y="89" width="235" height="44" rx="8" fill="#1e293b" stroke="#fcd34d"/>
+    <text x="45" y="117" fill="#f8fafc" font-size="18" font-weight="650" text-anchor="start">First delivery</text>
+    <rect x="28" y="165" width="235" height="44" rx="8" fill="#1e293b" stroke="#fcd34d"/>
+    <text x="45" y="193" fill="#f8fafc" font-size="18" font-weight="650" text-anchor="start">Commit receipt</text>
+    <rect x="28" y="241" width="235" height="44" rx="8" fill="#1e293b" stroke="#fcd34d"/>
+    <text x="45" y="269" fill="#f8fafc" font-size="18" font-weight="650" text-anchor="start">Retry same event</text>
+    <path d="M48 133v29m-5-5 5 5 5-5M48 209v29m-5-5 5 5 5-5M263 187h20m-5-5 5 5-5 5M263 263h20m-5-5 5 5-5 5" fill="none" stroke="#fcd34d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="65" y="155" fill="#cbd5e1" font-size="15" font-weight="400" text-anchor="start">Write one marker</text>
+    <text x="65" y="231" fill="#cbd5e1" font-size="15" font-weight="400" text-anchor="start">503 prompts retry</text>
+    <rect x="290" y="165" width="162" height="44" rx="8" fill="#24334b"/>
+    <rect x="290" y="241" width="162" height="44" rx="8" fill="#24334b"/>
+    <text x="371" y="192" fill="#fcd34d" font-size="14" font-weight="650" text-anchor="middle">Receipt exists</text>
+    <text x="371" y="268" fill="#fcd34d" font-size="14" font-weight="650" text-anchor="middle">204 on repeat</text>
+    <path d="M28 307h424" stroke="#475569"/>
+    <text x="240" y="333" fill="#e2e8f0" font-size="16" font-weight="500" text-anchor="middle">The marker count stays at one.</text>
+  </g>
+</svg>

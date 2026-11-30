@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 354" role="img" aria-labelledby="title desc">
+  <title id="title">Capture timeline</title>
+  <desc id="desc">Sandbox sender → Capture endpoint → Test handler. 202 to sender. 415 to forwarder. Compare method, media type, and event ID.</desc>
+  <rect width="480" height="354" rx="18" fill="#09090b"/>
+  <path d="M27 28v43" stroke="#6ee7b7" stroke-width="4" stroke-linecap="round"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="42" y="45" fill="#f4f4f5" font-size="25" font-weight="700" text-anchor="start">Capture timeline</text>
+    <text x="42" y="69" fill="#d4d4d8" font-size="17" font-weight="400" text-anchor="start">Trace both HTTP responses</text>
+    <rect x="28" y="89" width="235" height="44" rx="8" fill="#18181b" stroke="#6ee7b7"/>
+    <text x="45" y="117" fill="#f4f4f5" font-size="18" font-weight="650" text-anchor="start">Sandbox sender</text>
+    <rect x="28" y="165" width="235" height="44" rx="8" fill="#18181b" stroke="#6ee7b7"/>
+    <text x="45" y="193" fill="#f4f4f5" font-size="18" font-weight="650" text-anchor="start">Capture endpoint</text>
+    <rect x="28" y="241" width="235" height="44" rx="8" fill="#18181b" stroke="#6ee7b7"/>
+    <text x="45" y="269" fill="#f4f4f5" font-size="18" font-weight="650" text-anchor="start">Test handler</text>
+    <path d="M48 133v29m-5-5 5 5 5-5M48 209v29m-5-5 5 5 5-5M263 187h20m-5-5 5 5-5 5M263 263h20m-5-5 5 5-5 5" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="65" y="155" fill="#d4d4d8" font-size="15" font-weight="400" text-anchor="start">POST event</text>
+    <text x="65" y="231" fill="#d4d4d8" font-size="15" font-weight="400" text-anchor="start">Forward same bytes</text>
+    <rect x="290" y="165" width="162" height="44" rx="8" fill="#27272a"/>
+    <rect x="290" y="241" width="162" height="44" rx="8" fill="#27272a"/>
+    <text x="371" y="192" fill="#6ee7b7" font-size="14" font-weight="650" text-anchor="middle">202 to sender</text>
+    <text x="371" y="268" fill="#6ee7b7" font-size="14" font-weight="650" text-anchor="middle">415 to forwarder</text>
+    <path d="M28 307h424" stroke="#3f3f46"/>
+    <text x="240" y="333" fill="#d4d4d8" font-size="16" font-weight="500" text-anchor="middle">Compare method, media type, and event ID.</text>
+  </g>
+</svg>

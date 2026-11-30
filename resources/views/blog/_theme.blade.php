@@ -1,0 +1,1 @@
+<div class="blog-theme-shell @if($blog->slug === \App\Models\Blog::PRIMARY_SLUG)webhook-inspector-theme @endif theme-surface-{{ $theme['surface_mode'] }} theme-font-{{ $theme['font_pairing'] }} theme-width-{{ $theme['container_width'] }} theme-radius-{{ $theme['card_radius'] }} theme-hero-{{ $theme['hero_banner_style'] }}" style="--blog-accent: {{ $theme['accent_color'] }};">

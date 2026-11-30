@@ -28,9 +28,6 @@ class PagesController extends Controller
                 'billing_mode' => $billingEnabled ? config('billing.stripe_mode') : null,
                 'signed_in' => auth()->check(),
                 'selected_plan' => in_array(request()->query('plan'), ['developer', 'pro', 'team'], true) ? request()->query('plan') : null,
-                ...($billingEnabled ? [] : [
-                    'billing_note' => 'Paid checkout is currently unavailable on this deployment: billing is not configured.',
-                ]),
                 'policies' => [
                     ['h' => 'What counts toward my quota?', 'p' => 'Accepted inbound captures count toward the project owner’s quota across all endpoints. Usage starts a new calendar month in UTC. Deleting history does not reset usage.'],
                     ['h' => 'What happens at the limit?', 'p' => 'Managed receivers reject new captures once the account reaches its monthly limit. Rejected requests are not stored or forwarded. There are no automatic overage charges or quota grace periods.'],

@@ -1,6 +1,9 @@
 <?php
 
+use Illuminate\Foundation\Testing\RefreshDatabase;
 use Inertia\Testing\AssertableInertia as Assert;
+
+uses(RefreshDatabase::class);
 
 it('discloses the quota and subscription fallback without enabling checkout', function () {
     config(['billing.managed' => true, 'billing.stripe_mode' => null]);

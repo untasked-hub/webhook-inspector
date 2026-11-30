@@ -82,7 +82,7 @@ test('hosted test-mode billing enables when all five dedicated test secrets are 
         $this->get('/pricing')->assertOk()->assertInertia(fn ($page) => $page
             ->where('page.billing_enabled', false)
             ->where('page.billing_mode', null)
-            ->where('page.billing_note', 'Paid checkout is currently unavailable on this deployment: billing is not configured.'));
+            ->missing('page.billing_note'));
     } finally {
         foreach ($values as $name => $value) $env->clear($name);
         $env->clear('BILLING_CHECKOUT_ENABLED');
@@ -112,7 +112,7 @@ test('public information pages render and disclose billing state', function () {
     foreach (['pricing', 'docs', 'self-hosting', 'privacy', 'terms'] as $slug) {
         $this->get('/'.$slug)->assertOk()->assertInertia(fn ($page) => $page->component('Info')->has('page.title')->has('page.sections'));
     }
-    $this->get('/pricing')->assertInertia(fn ($page) => $page->where('page.billing_note', 'Paid checkout is currently unavailable on this deployment: billing is not configured.')->has('page.plans', 4));
+    $this->get('/pricing')->assertInertia(fn ($page) => $page->missing('page.billing_note')->has('page.plans', 4));
     $this->get('/missing-page')->assertNotFound();
     billingConfig();
     $this->get('/pricing')->assertInertia(fn ($page) => $page->where('page.billing_enabled', true));
