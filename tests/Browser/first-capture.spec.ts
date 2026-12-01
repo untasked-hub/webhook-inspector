@@ -16,7 +16,10 @@ test('new account captures and inspects a real synthetic webhook on mobile', asy
   await page.getByRole('button', { name: 'Create', exact: true }).click()
   await page.getByRole('button', { name: 'Sandbox', exact: true }).click()
   await expect(page.getByRole('heading', { name: 'Send a test request' })).toBeVisible()
-  const url = await page.getByText('Receive URL · keep this secret').locator('+ code').textContent()
+  const receiverSection = page.locator('div:visible:has(> code:visible)').filter({
+    has: page.getByText('Receive URL · keep this secret', { exact: true }),
+  })
+  const url = await receiverSection.locator(':scope > code:visible').textContent()
   const endpoint = new URL(url!.trim())
   expect(endpoint.origin).toBe(new URL(page.url()).origin)
   const response = await page.request.post(endpoint.toString(), { data: { event: 'quickstart.ping' } })
